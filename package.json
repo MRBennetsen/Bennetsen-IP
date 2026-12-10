@@ -1,0 +1,11 @@
+{
+  "name": "bennetsen-ip",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bennetsen IP - Azure Static Web App der returnerer din offentlige IP-adresse",
+  "scripts": {
+    "dev": "node scripts/dev-server.js",
+    "sync-html": "node scripts/sync-html.js",
+    "test": "node --test tests/ip.test.js"
+  }
+}

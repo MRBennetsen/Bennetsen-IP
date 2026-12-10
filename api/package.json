@@ -1,0 +1,6 @@
+{
+  "name": "bennetsen-ip-api",
+  "version": "1.0.0",
+  "description": "Azure Static Web Apps Managed API for returning the caller's public IP address",
+  "main": "ip/index.js"
+}

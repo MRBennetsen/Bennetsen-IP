@@ -1,0 +1,40 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "rewrite": "/api/ip"
+    },
+    {
+      "route": "/index.html",
+      "rewrite": "/api/ip"
+    },
+    {
+      "route": "/raw",
+      "rewrite": "/api/ip/raw"
+    },
+    {
+      "route": "/json",
+      "rewrite": "/api/ip/json"
+    },
+    {
+      "route": "/text",
+      "rewrite": "/api/ip/text"
+    },
+    {
+      "route": "/plain",
+      "rewrite": "/api/ip/text"
+    }
+  ],
+  "navigationFallback": {
+    "rewrite": "/api/ip",
+    "exclude": ["/api/*", "/*.css", "/*.js", "/*.svg", "/*.ico", "/*.png", "/robots.txt"]
+  },
+  "globalHeaders": {
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Referrer-Policy": "no-referrer"
+  },
+  "platform": {
+    "apiRuntime": "node:20"
+  }
+}
